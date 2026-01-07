@@ -1,0 +1,49 @@
+# Compiled class files
+*.class
+/target/
+/build/
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Gradle
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+
+# Environment variables
+.env
+application-local.properties
+application-dev.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+HELP.md

@@ -1,0 +1,47 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.ytech:backend >--------------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\L\ytech-backend\backend\target
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ backend ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 57 resources
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 38 source files to C:\Users\L\ytech-backend\backend\target\classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/L/ytech-backend/backend/src/main/java/com/ytech/backend/controller/OrderController.java:[116,48] incompatible types: java.lang.Double cannot be converted to java.math.BigDecimal
+[ERROR] /C:/Users/L/ytech-backend/backend/src/main/java/com/ytech/backend/controller/OrderController.java:[119,59] cannot find symbol
+  symbol:   method multiply(java.math.BigDecimal)
+  location: class java.lang.Double
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.503 s
+[INFO] Finished at: 2026-01-07T20:13:03+03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/L/ytech-backend/backend/src/main/java/com/ytech/backend/controller/OrderController.java:[116,48] incompatible types: java.lang.Double cannot be converted to java.math.BigDecimal
+[ERROR] /C:/Users/L/ytech-backend/backend/src/main/java/com/ytech/backend/controller/OrderController.java:[119,59] cannot find symbol
+[ERROR]   symbol:   method multiply(java.math.BigDecimal)
+[ERROR]   location: class java.lang.Double
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
